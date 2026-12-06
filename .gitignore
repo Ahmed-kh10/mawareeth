@@ -1,0 +1,17 @@
+# .NET
+bin/
+obj/
+*.user
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+
+# Secrets - لازم تفضل مخفية
+appsettings.Development.json
+appsettings.Production.json
+**/appsettings.json
+
+# IDE
+.vs/
+.vscode/

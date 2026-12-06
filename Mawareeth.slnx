@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Mawareeth.API/Mawareeth.API.csproj" />
+    <Project Path="src/Mawareeth.Application/Mawareeth.Application.csproj" />
+    <Project Path="src/Mawareeth.Domain/Mawareeth.Domain.csproj" />
+    <Project Path="src/Mawareeth.Infrastructure/Mawareeth.Infrastructure.csproj" />
+    <Project Path="src/Mawareeth.SharedKernel/Mawareeth.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Mawareeth.Domain.UnitTests/Mawareeth.Domain.UnitTests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,17 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "PUT_YOUR_CONNECTION_STRING_HERE"
+  },
+  "Jwt": {
+    "Key": "PUT_A_LONG_RANDOM_SECRET_KEY_HERE",
+    "Issuer": "MawareethAPI",
+    "Audience": "MawareethClient"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}
