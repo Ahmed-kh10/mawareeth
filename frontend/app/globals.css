@@ -1,0 +1,40 @@
+:root {
+  --void: #05060f;
+  --void2: #0a0d1f;
+  --gold: #d4af6a;
+  --gold-glow: #f2d59a;
+  --cyan: #5fe8d8;
+  --ivory: #f2efe6;
+  --ivory-dim: #9b9db8;
+  --line: rgba(212, 175, 106, 0.18);
+  --glass: rgba(255, 255, 255, 0.04);
+  --glass-border: rgba(212, 175, 106, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: radial-gradient(
+    ellipse at 50% -10%,
+    #131738 0%,
+    var(--void) 55%,
+    #020208 100%
+  );
+  color: var(--ivory);
+  line-height: 1.7;
+  min-height: 100vh;
+}
+
+body {
+  font-family: var(--font-tajawal), sans-serif;
+}
+
+h1,
+h2,
+.amiri {
+  font-family: var(--font-amiri), serif;
+}
