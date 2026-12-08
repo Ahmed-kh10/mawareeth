@@ -107,6 +107,19 @@ export default function LoginPage() {
         >
           {loading ? 'جارٍ الدخول...' : 'دخول'}
         </button>
+        <p
+          style={{
+            textAlign: 'center',
+            marginTop: '20px',
+            color: 'var(--ivory-dim)',
+            fontSize: '0.9rem',
+          }}
+        >
+          معندكش حساب؟{' '}
+          <a href="/register" style={{ color: 'var(--gold-glow)' }}>
+            اعمل حساب جديد
+          </a>
+        </p>
       </form>
     </main>
   );
