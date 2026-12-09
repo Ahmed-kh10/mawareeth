@@ -17,7 +17,7 @@ public static class DependencyInjection
     {
         var connectionString = configuration.GetConnectionString("DefaultConnection");
         services.AddDbContext<MawareethDbContext>(options =>
-            options.UseNpgsql(connectionString));
+            options.UseSqlServer(connectionString));
 
         services.AddScoped<IInheritanceCaseRepository, InheritanceCaseRepository>();
         services.AddScoped<IUnitOfWork, UnitOfWork>();
