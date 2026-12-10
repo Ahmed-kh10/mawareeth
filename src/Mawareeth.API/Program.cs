@@ -75,6 +75,28 @@ app.UseMiddleware<Mawareeth.API.Middlewares.ExceptionHandlingMiddleware>();
 app.UseAuthentication();
 app.UseAuthorization();
 
+// Root Endpoint
+app.MapGet("/", () =>
+{
+    return Results.Ok(new
+    {
+        Application = "Mawareeth API",
+        Status = "Running",
+        Message = "Mawareeth API is working successfully",
+        Version = "1.0.0"
+    });
+});
+
+// Health Check
+app.MapGet("/health", () =>
+{
+    return Results.Ok(new
+    {
+        Status = "Healthy",
+        Timestamp = DateTime.UtcNow
+    });
+});
+
 app.MapControllers();
 
 app.Run();
