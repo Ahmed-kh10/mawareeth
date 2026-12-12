@@ -42,12 +42,15 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
 // Authorization
 builder.Services.AddAuthorization();
 
-// CORS (مؤقت للتطوير: يسمح بس للفرونت إند المحلي يتكلم مع الـ API)
+// CORS
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowFrontend", policy =>
     {
-        policy.WithOrigins("http://localhost:3000")
+        policy.WithOrigins(
+                "http://localhost:3000",
+                "https://PUT-YOUR-VERCEL-URL.vercel.app"
+              )
               .AllowAnyHeader()
               .AllowAnyMethod();
     });
