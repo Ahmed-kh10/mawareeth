@@ -49,7 +49,7 @@ builder.Services.AddCors(options =>
     {
         policy.WithOrigins(
                 "http://localhost:3000",
-                "https://PUT-YOUR-VERCEL-URL.vercel.app"
+                "https://mawareeth.vercel.app"
               )
               .AllowAnyHeader()
               .AllowAnyMethod();
