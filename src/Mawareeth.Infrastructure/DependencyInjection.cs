@@ -3,10 +3,12 @@ using Mawareeth.Infrastructure.Identity;
 using Mawareeth.Infrastructure.Persistence;
 using Mawareeth.Infrastructure.Repositories;
 using Mawareeth.Infrastructure.Security;
+using Microsoft.AspNetCore.DataProtection;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using System.IO;
 
 
 namespace Mawareeth.Infrastructure;
@@ -24,8 +26,9 @@ public static class DependencyInjection
         services.AddScoped<ITokenService, TokenService>();
         services.AddScoped<IIdentityService, IdentityService>();
 
-        services.AddDataProtection();
-
+        services.AddDataProtection()
+            .PersistKeysToFileSystem(new DirectoryInfo(Path.Combine(AppContext.BaseDirectory, "dp-keys")))
+            .SetApplicationName("MawareethAPI");
         services.AddIdentityCore<ApplicationUser>(options =>
         {
             options.Password.RequiredLength = 8;
